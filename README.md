@@ -1,50 +1,65 @@
-# Virtual Keyboard using Hand Gestures
+# Virtual Keyboard Using Hand Gestures
 
-This project demonstrates a virtual keyboard system implemented using hand gestures. It utilizes the MediaPipe library for hand tracking and OpenCV for video capturing and processing.
+A webcam-based virtual keyboard project that uses hand tracking to let a user interact with an on-screen keyboard through gestures.
 
 ## Overview
 
-The virtual keyboard system allows users to interact with their computers using hand gestures captured through a webcam. By moving their fingers in front of the camera, users can simulate keystrokes to input text or perform other keyboard actions.
+The application captures video from a webcam, detects hand landmarks, and uses hand movements to interact with a virtual keyboard. The project uses MediaPipe for hand tracking and OpenCV for camera capture and image processing.
 
 ## Features
 
-- Hand gesture recognition: Detects hand gestures using the MediaPipe library.
-- Virtual keyboard interface: Displays a graphical user interface of a virtual keyboard on the screen.
-- Text input: Allows users to input text by selecting keys on the virtual keyboard.
-- Special keys: Supports special keys such as space, backspace, and mode switch.
+- Hand tracking with MediaPipe
+- On-screen virtual keyboard interface
+- Text input through hand gestures
+- Special-key support, including Space and Backspace
+- Webcam-based interaction
 
-## Requirements
+## Technology
 
-- Python 3.x
+- Python 3
 - OpenCV
 - MediaPipe
 - pynput
 
 ## Installation
 
-1. Clone the repository:
+1. Clone this repository:
 
    ```bash
-   git clone https://github.com/manmohanqqq/virtual-keyboard.git
-Install the required dependencies:
+   git clone https://github.com/manmohanqqq/virtual-keyboard-using-hands-and-camera-.git
+   cd virtual-keyboard-using-hands-and-camera-
+   ```
 
-bash
-Copy code
-pip install -r requirements.txt
-Usage
-Run the main Python script:
+2. Install the dependencies:
 
-bash
-Copy code
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+   If the repository does not contain a `requirements.txt` file, install the packages listed in the Technology section individually.
+
+## Run
+
+Run the project's main Python script:
+
+```bash
 python virtual_keyboard.py
-Position your hand in front of the webcam and move your fingers to interact with the virtual keyboard.
+```
 
-Use the virtual keyboard to input text or perform keyboard actions.
+If your main script has a different filename, replace `virtual_keyboard.py` with the actual filename.
 
-Demo
-watch the video
+Allow camera access, position your hand within the webcam view, and use the detected gestures to interact with the keyboard.
 
-Credits
-MediaPipe
-OpenCV
-pynput
+## Demo
+
+A demo video or screenshots can be added here when available.
+
+## Libraries and acknowledgements
+
+- [MediaPipe](https://mediapipe.dev/)
+- [OpenCV](https://opencv.org/)
+- [pynput](https://pynput.readthedocs.io/)
+
+## Contributing
+
+Suggestions and improvements are welcome. Please open an issue to discuss a change before submitting a pull request.
